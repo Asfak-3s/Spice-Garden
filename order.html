@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Spice Garden</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+        <div class="logo">
+            <h2>🍽️ Spice Garden</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="order.html" class="active">Order</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- PAGE TITLE -->
+<section class="page-banner">
+    <h1>Place Your Order</h1>
+    <p>Select your favorite food and add to cart</p>
+</section>
+
+<!-- MENU ITEMS -->
+<section class="menu">
+
+    <div class="menu-card">
+        <img src="chicken biryani.jpg">
+        <h3>Chicken Biryani</h3>
+        <p>Rs. 1200</p>
+        <button onclick="addToCart('Chicken Biryani',1200)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="pizzaf.jpg">
+        <h3>Pizza</h3>
+        <p>Rs. 1800</p>
+        <button onclick="addToCart('Pizza',1800)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="Cheese Burger.jpg">
+        <h3>Burger</h3>
+        <p>Rs. 850</p>
+        <button onclick="addToCart('Burger',850)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="chicken kottu.jpg">
+        <h3>Kottu</h3>
+        <p>Rs. 950</p>
+        <button onclick="addToCart('Kottu',950)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="chicken noodle.jpg">
+        <h3>Noodles</h3>
+        <p>Rs. 900</p>
+        <button onclick="addToCart('Noodles',900)">Add to Cart</button>
+    </div>
+
+    <div class="menu-card">
+        <img src="Fried Rice.jpg">
+        <h3>Fried Rice</h3>
+        <p>Rs. 1100</p>
+        <button onclick="addToCart('Fried Rice',1100)">Add to Cart</button>
+    </div>
+
+</section>
+
+<!-- CART -->
+<section class="cart-section">
+
+    <h2>🛒 Your Cart</h2>
+
+    <ul id="cartList"></ul>
+
+    <h3>Total: Rs. <span id="total">0</span></h3>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+</section>
+
+<footer>
+    <p>© 2026 Spice Garden Restaurant</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="order.js"></script>
+
+</body>
+</html>
